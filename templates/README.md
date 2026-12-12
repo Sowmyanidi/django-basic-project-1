@@ -1,0 +1,1 @@
+This is my first django project. Its an employee database application.
